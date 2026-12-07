@@ -1,0 +1,20 @@
+# Credenciales y datos sensibles
+secrets/*.json
+backend/.env
+
+# Base de datos y archivos generados
+database/parqueo.db
+database/backups/*
+!database/backups/.gitkeep
+
+# Python
+__pycache__/
+*.pyc
+
+# Node/otros
+.DS_Store
+
+# Importaciones y bases de datos locales
+database/imports/*
+database/*.db*
+database/*.sqlite*
